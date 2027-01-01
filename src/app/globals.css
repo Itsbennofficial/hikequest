@@ -1,26 +1,172 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Palette sampled directly from the client's design mockup rather than guessed.
+   See the plan file for the pixel coordinates each value came from. */
+@theme {
+  --color-forest: #052808;
+  --color-forest-soft: #0a3a0e;
+  --color-green-700: #1d5317;
+  --color-green-600: #266e1a;
+  --color-green-500: #3c7605;
+  --color-green-400: #589700;
+  --color-lime: #88bb38;
+  --color-lime-soft: #a9d45f;
+  --color-gold: #f4c827;
+  --color-gold-dark: #d9ac10;
+  --color-sand: #f9f9f9;
+  --color-ink: #14210f;
+  --color-muted: #5b6b56;
+  --color-line: #e2e6df;
+
+  --font-display: var(--font-hq-display), "Arial Narrow Bold", "Arial Black", system-ui, sans-serif;
+  --font-sans: var(--font-hq-body), system-ui, -apple-system, sans-serif;
+
+  --shadow-card: 0 10px 30px -12px rgb(5 40 8 / 0.28);
+  --shadow-lift: 0 22px 48px -20px rgb(5 40 8 / 0.45);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer components {
+  /* Skeleton shimmer.
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+     One sweep across a neutral block, keyed to the site's own line/sand tokens
+     so a loading card reads as the same material as the card it becomes.
+     The gradient is a background sweep rather than an overlay element, which
+     keeps a skeleton to a single div and costs no extra DOM. */
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-line);
+    border-radius: 0.5rem;
+  }
+
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgb(255 255 255 / 0.62),
+      transparent
+    );
+    animation: hq-shimmer 1.4s ease-in-out infinite;
+  }
+
+  /* On a dark panel the light sweep is right but the base must not be. */
+  .skeleton-on-dark {
+    background-color: rgb(255 255 255 / 0.13);
+  }
+
+  .skeleton-on-dark::after {
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgb(255 255 255 / 0.2),
+      transparent
+    );
+  }
+
+  @keyframes hq-shimmer {
+    100% { transform: translateX(100%); }
+  }
+
+  /* A sweeping highlight is exactly the kind of motion that triggers
+     vestibular symptoms. Hold the block, drop the animation. */
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton::after { animation: none; }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* The mockup sets every heading in a heavy condensed face. */
+  h1, h2, h3, .display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+    line-height: 1.05;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 1024px) {
+    .container-page { padding-inline: 2rem; }
+  }
+
+  .section-heading {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  /* The mockup rules a thin line either side of each section title. */
+  .section-heading::before,
+  .section-heading::after {
+    content: "";
+    height: 2px;
+    width: clamp(1.5rem, 8vw, 5rem);
+    background: linear-gradient(90deg, transparent, var(--color-lime));
+  }
+
+  .section-heading::after {
+    background: linear-gradient(90deg, var(--color-lime), transparent);
+  }
+
+  .link-underline {
+    background-image: linear-gradient(var(--color-lime), var(--color-lime));
+    background-size: 0% 2px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size 0.25s ease;
+  }
+
+  .link-underline:hover { background-size: 100% 2px; }
+
+  .prose-trail p { margin-bottom: 1.1rem; line-height: 1.75; }
+  .prose-trail h2 {
+    font-size: 1.5rem;
+    margin: 2rem 0 0.85rem;
+    color: var(--color-forest);
+  }
+}
+
+/* Hide scrollbars on the horizontal carousels while keeping them scrollable,
+   which is what makes the gallery swipeable on a phone. */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }

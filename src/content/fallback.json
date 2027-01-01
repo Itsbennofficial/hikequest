@@ -1,0 +1,951 @@
+{
+  "site": {
+    "name": "HikeQuest Tours and Safaris",
+    "shortName": "HikeQuest",
+    "tagline": "One Safari at a Time",
+    "phone": "0710 262 627",
+    "phoneE164": "+254710262627",
+    "whatsapp": "254710262627",
+    "email": "info@hikequest.co.ke",
+    "location": "Narok, Kenya",
+    "hours": "Monday to Saturday, 8:00 AM to 6:00 PM",
+    "socials": {
+      "facebook": "https://www.facebook.com/profile.php?id=61591811011634",
+      "instagram": "https://www.instagram.com/hikequest_tours_and_safari",
+      "tiktok": "https://www.tiktok.com/@hikequesttoursandsafaris"
+    },
+    "stats": [
+      {
+        "value": "150+",
+        "label": "Happy Adventurers"
+      },
+      {
+        "value": "40+",
+        "label": "Successful Tours"
+      },
+      {
+        "value": "10+",
+        "label": "Adventure Destinations"
+      },
+      {
+        "value": "100%",
+        "label": "Customer Satisfaction"
+      }
+    ],
+    "mission": "To inspire people to discover Kenya's hidden beauty one adventure at a time.",
+    "vision": "To become Kenya's leading youth adventure and travel community.",
+    "values": [
+      "Safety",
+      "Teamwork",
+      "Integrity",
+      "Passion",
+      "Respect",
+      "Excellence"
+    ],
+    "about": "HikeQuest Tours & Safaris is a youth-driven Kenyan adventure company that creates unforgettable outdoor experiences. We connect people with nature while promoting friendship, wellness and exploration."
+  },
+  "heroSlides": [
+    {
+      "image": "hq-waterfall-group",
+      "eyebrow": "Hiking · Camping · Cycling · Safaris · Road Trips · Team Building",
+      "title": "Explore Kenya",
+      "highlight": "Like Never Before",
+      "body": "Weekend adventures across the Rift Valley, the highlands and the parks, run by people who grew up walking them."
+    },
+    {
+      "image": "hero-mount-kenya",
+      "eyebrow": "Guided summit treks",
+      "title": "Stand On Top",
+      "highlight": "Of Mount Kenya",
+      "body": "From an easy Ngong Hills morning to Point Lenana at 4,985 metres, we build the route around what you can already do."
+    },
+    {
+      "image": "hero-amboseli",
+      "eyebrow": "Game drives and park trips",
+      "title": "Meet The Wild",
+      "highlight": "Face To Face",
+      "body": "Amboseli under Kilimanjaro, the Mara in migration season, Nakuru's flamingos. Transport, park entry and a guide sorted."
+    }
+  ],
+  "adventures": [
+    {
+      "slug": "hiking",
+      "title": "Hiking",
+      "icon": "boot",
+      "summary": "Explore breathtaking trails and conquer mountains.",
+      "priceKsh": 200,
+      "duration": "Day trip to 3 days",
+      "difficulty": "Beginner to advanced",
+      "groupSize": "6 to 40 people",
+      "location": "Ngong Hills, Elephant Hill, Mount Longonot, Mount Kenya",
+      "image": "hq-longonot-summit",
+      "featured": true,
+      "sort": 1,
+      "description": "Our hikes run every other weekend and they are the reason most people find us. We start beginners on the Ngong Hills ridge, move them up to the Mount Longonot crater rim then on to Elephant Hill in the Aberdares. Anyone who wants the full thing goes to Point Lenana on Mount Kenya over three days.\n\nEvery hike leaves Narok early, travels together and comes back the same evening unless it is a mountain trip. A lead guide sets the pace at the front while a sweeper stays with the slowest walker, so nobody is ever left behind on a trail.",
+      "includes": [
+        "Return transport from Narok",
+        "Certified mountain guide",
+        "Park or conservancy entry fees",
+        "First aid kit and a trained responder",
+        "Group photos from the day"
+      ],
+      "highlights": [
+        {
+          "name": "Ngong Hills",
+          "detail": "A seven-peak ridge walk on Nairobi's doorstep with the Rift Valley on one side and the city on the other. About 4 to 5 hours."
+        },
+        {
+          "name": "Mount Longonot",
+          "detail": "A steep climb to the crater rim at 2,776 metres then a full loop around the crater. About 5 to 6 hours."
+        },
+        {
+          "name": "Elephant Hill",
+          "detail": "The one hikers talk about afterwards. Bamboo forest, moorland then a cold summit at 3,590 metres in the Aberdares."
+        },
+        {
+          "name": "Point Lenana",
+          "detail": "The trekker's summit of Mount Kenya at 4,985 metres, reached over three days with a sunrise push on the final morning."
+        }
+      ],
+      "priceToKsh": 0,
+      "priceNote": "Local hikes within Narok start at Ksh 200. Trips to destinations further afield are priced on the distance and the park fees, so ask us for the day you want."
+    },
+    {
+      "slug": "camping",
+      "title": "Camping",
+      "icon": "tent",
+      "summary": "Experience unforgettable nights under the stars.",
+      "priceKsh": 1000,
+      "duration": "1 to 2 nights",
+      "difficulty": "Beginner friendly",
+      "groupSize": "8 to 30 people",
+      "location": "Naivasha, Hell's Gate, Aberdares, Tsavo",
+      "image": "hq-camp-pitched",
+      "featured": true,
+      "sort": 2,
+      "description": "We camp where you wake up somewhere worth waking up in. Lake Naivasha for the hippos at dawn, the Hell's Gate campsites under the cliffs, the Aberdare moorland when people want cold nights around a serious fire.\n\nTents, mattresses and cooking gear come with us. You bring a sleeping bag, warm layers and a torch. Evenings are the point of the trip more than the destination is, so we keep the group small enough that everybody knows everybody by the second night.",
+      "includes": [
+        "Return transport",
+        "Tents and sleeping mattresses",
+        "Camping fees",
+        "Dinner, breakfast and firewood",
+        "Camp lead and night security"
+      ],
+      "highlights": [
+        {
+          "name": "Lake Naivasha",
+          "detail": "Lakeside camping on the Rift Valley floor. Boat rides and a walk on Crescent Island where you move on foot among zebra and giraffe."
+        },
+        {
+          "name": "Hell's Gate",
+          "detail": "Camp inside the park below the cliffs, cycle the valley floor in the morning then walk the Ol Njorowa gorge."
+        },
+        {
+          "name": "Aberdare moorland",
+          "detail": "High, cold and quiet. Bring every warm layer you own. The night sky up here is the whole reason to come."
+        }
+      ],
+      "priceToKsh": 0,
+      "priceNote": ""
+    },
+    {
+      "slug": "cycling-tours",
+      "title": "Cycling Tours",
+      "icon": "bike",
+      "summary": "Ride through scenic routes and beautiful landscapes.",
+      "priceKsh": 300,
+      "duration": "Half day to full day",
+      "difficulty": "Moderate",
+      "groupSize": "10 to 50 riders",
+      "location": "Hell's Gate, Karura Forest, Rift Valley routes",
+      "image": "hq-cycling-euphorbia",
+      "featured": true,
+      "sort": 3,
+      "description": "Hell's Gate is the only national park in Kenya where you can ride a bicycle among the game, so that is where most of our rides go. You cycle the valley floor with zebra and buffalo grazing a short distance off the track, park the bikes then walk down into the gorge.\n\nFor riders who want distance rather than scenery we run road routes through the Rift Valley from Narok. Bikes can be hired at the gate if you do not own one. Helmets are not optional on any of our rides.",
+      "includes": [
+        "Return transport with a bike rack",
+        "Park entry fees",
+        "Ride marshal and a support vehicle",
+        "Bike hire available at extra cost",
+        "Water and a packed lunch"
+      ],
+      "highlights": [
+        {
+          "name": "Hell's Gate valley floor",
+          "detail": "Roughly 22km of flat track between the cliffs, riding among zebra, warthog and buffalo."
+        },
+        {
+          "name": "Ol Njorowa gorge",
+          "detail": "Leave the bikes at Central Tower and walk down into the narrow hot-spring gorge that inspired the Lion King landscapes."
+        },
+        {
+          "name": "Rift Valley road routes",
+          "detail": "For riders who want distance rather than game. Long, open tarmac with the escarpment on one side and a support vehicle behind you."
+        }
+      ],
+      "priceToKsh": 500,
+      "priceNote": ""
+    },
+    {
+      "slug": "wildlife-safaris",
+      "title": "Wildlife Safaris",
+      "icon": "paw",
+      "summary": "Discover Kenya's amazing wildlife and parks.",
+      "priceKsh": 1000,
+      "duration": "Day trip to 3 days",
+      "difficulty": "All welcome",
+      "groupSize": "6 to 45 people",
+      "location": "Maasai Mara, Amboseli, Lake Nakuru, Nairobi National Park",
+      "image": "adventure-safaris",
+      "featured": true,
+      "sort": 4,
+      "description": "A game drive should not need a fortnight of planning or a five-figure budget. Our day trips take a group out of Narok before dawn, spend the day in the park then bring everyone home the same night. Longer Mara trips run over two or three days when people want the migration.\n\nWe handle park entry, transport and the guide. The vehicle has a pop-up roof so everybody gets a clear view rather than taking turns at a window.",
+      "includes": [
+        "Transport in a pop-up roof vehicle",
+        "Park entry fees",
+        "Professional driver guide",
+        "Bottled water",
+        "Accommodation on multi-day trips"
+      ],
+      "highlights": [
+        {
+          "name": "Maasai Mara",
+          "detail": "Big cats year round. Between July and October the wildebeest crossings turn the Mara river into the reason everyone comes."
+        },
+        {
+          "name": "Amboseli",
+          "detail": "Big elephant herds on open ground with Kilimanjaro behind them on a clear morning. The most photographed view in Kenya."
+        },
+        {
+          "name": "Lake Nakuru",
+          "detail": "Flamingos in their thousands plus a rhino sanctuary that gives you a realistic chance of both black and white rhino in a day."
+        },
+        {
+          "name": "Nairobi National Park",
+          "detail": "Lions with a city skyline behind them. The easiest half day in Kenya for a first safari, and worth the drive up."
+        }
+      ],
+      "priceToKsh": 0,
+      "priceNote": ""
+    },
+    {
+      "slug": "team-building",
+      "title": "Team Building",
+      "icon": "users",
+      "summary": "Strengthen your team through fun outdoor activities.",
+      "priceKsh": 1500,
+      "duration": "Half day to 2 days",
+      "difficulty": "Adapted to the group",
+      "groupSize": "15 to 200 people",
+      "location": "Narok, Naivasha, Nairobi, Limuru",
+      "image": "hq-fist-bump",
+      "featured": true,
+      "sort": 5,
+      "description": "Corporate days, church groups, university classes and family reunions. We build the day around what the group actually needs rather than running the same obstacle course for everybody.\n\nTell us the group size, the budget and what you want people to walk away with. We come back with a plan, a venue and a cost per head. Facilitators run the activities so your own people can take part instead of organising.",
+      "includes": [
+        "Venue sourcing and booking",
+        "Trained facilitators",
+        "All activity equipment",
+        "Transport arrangement",
+        "Meals arranged with the venue"
+      ],
+      "highlights": [
+        {
+          "name": "Half day at a local venue",
+          "detail": "Games, problem-solving stations and a debrief. In and out in four hours with no travel day lost."
+        },
+        {
+          "name": "Naivasha overnight",
+          "detail": "Activities in the afternoon, a fire and dinner at night then a boat ride or a hike before the drive home."
+        },
+        {
+          "name": "Hike-based team days",
+          "detail": "A ridge walk as the team activity itself. Cheaper than a venue and people remember it far longer."
+        }
+      ],
+      "priceToKsh": 0,
+      "priceNote": ""
+    },
+    {
+      "slug": "road-trips",
+      "title": "Road Trips",
+      "icon": "van",
+      "summary": "Scenic road trips to stunning destinations.",
+      "priceKsh": 2000,
+      "duration": "1 to 4 days",
+      "difficulty": "Easy",
+      "groupSize": "10 to 40 people",
+      "location": "Rift Valley, Coast, Western Kenya, Northern Kenya",
+      "image": "adventure-road-trips",
+      "featured": true,
+      "sort": 6,
+      "description": "Some trips are about the driving. The Rift Valley viewpoint on the old Naivasha road, the descent to Lake Bogoria's hot springs, the long run to Diani when a group wants the coast.\n\nWe fill a bus, plan the stops properly then let the trip do the rest. These fill up faster than anything else we run, so book early when a date goes up.",
+      "includes": [
+        "Return transport",
+        "Trip coordinator",
+        "Entry fees at the listed stops",
+        "Accommodation on overnight trips",
+        "A playlist nobody agrees on"
+      ],
+      "highlights": [
+        {
+          "name": "Rift Valley viewpoints",
+          "detail": "The classic run down the escarpment with stops at the viewpoints above Mai Mahiu."
+        },
+        {
+          "name": "Lake Bogoria",
+          "detail": "Hot springs, geysers and flamingos in a landscape that looks nothing like the rest of the country."
+        },
+        {
+          "name": "Diani and the coast",
+          "detail": "The long haul south for white sand and warm water. Usually run over a long weekend."
+        }
+      ],
+      "priceToKsh": 0,
+      "priceNote": ""
+    },
+    {
+      "slug": "dinner-nights",
+      "title": "Dinner Nights",
+      "icon": "utensils",
+      "summary": "An evening out with the HikeQuest crew, food and good company.",
+      "priceKsh": 400,
+      "priceToKsh": 0,
+      "priceNote": "Cost depends on the venue and what is laid on. Past dinner nights have started at Ksh 400. Message us and we will quote for the date you want.",
+      "duration": "An evening",
+      "difficulty": "All welcome",
+      "groupSize": "By arrangement",
+      "location": "Narok and nearby venues",
+      "image": "hq-dinner-table",
+      "featured": true,
+      "sort": 7,
+      "description": "Not every HikeQuest outing involves a trail. Dinner nights are an evening booked at a venue, a table held for the group and everyone in one place without a 5 AM start.\n\nThey run on announced dates and can also be arranged privately for your own group. Tell us the numbers and the kind of evening you want and we will come back with a venue and a cost per head.",
+      "includes": [
+        "A venue booked for the group",
+        "A table held under the HikeQuest booking",
+        "Coordination on the night"
+      ],
+      "highlights": []
+    },
+    {
+      "slug": "dates",
+      "title": "Dates",
+      "icon": "heart",
+      "summary": "An evening planned for two, arranged end to end.",
+      "priceKsh": 0,
+      "priceToKsh": 0,
+      "priceNote": "Priced on the venue and what you want included. Message us and we will quote you.",
+      "duration": "An evening",
+      "difficulty": "All welcome",
+      "groupSize": "Two",
+      "location": "Narok and nearby venues",
+      "image": "hq-date-night",
+      "featured": true,
+      "sort": 8,
+      "description": "A date arranged so neither of you has to organise it. We book the venue, hold the table and handle the details on the day.\n\nTell us the date, the budget and anything you want built in and we will put it together. Everything from where you sit to what is waiting when you arrive is worth telling us about in advance.",
+      "includes": [
+        "A venue booked and a table held",
+        "Planning ahead of the evening",
+        "Arrangements confirmed before you arrive"
+      ],
+      "highlights": []
+    }
+  ],
+  "events": [
+    {
+      "slug": "mount-longonot-camping-hike",
+      "title": "Mount Longonot Camping and Hike",
+      "subtitle": "Two days · summit and crater rim",
+      "startsAt": "2024-10-12T06:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Mount Longonot National Park",
+      "distanceKm": 0,
+      "feeKsh": 1200,
+      "feeLabel": "Per person",
+      "image": "hq-longonot-summit",
+      "poster": "poster-longonot-2024",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "Two days of hiking and camping at Mount Longonot. A scenic climb to the crater rim at 2,780 metres, views across the Great Rift Valley then a night under the stars.",
+      "includes": [
+        "Transport",
+        "Park fees",
+        "Camping",
+        "A guide"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "banana-hill-hike",
+      "title": "Banana Hill Hike",
+      "subtitle": "Narok County · all fitness levels",
+      "startsAt": "2024-11-09T06:00:00+03:00",
+      "locationFrom": "Maasai Mara University Main Gate",
+      "locationTo": "Banana Hill, Narok County",
+      "distanceKm": 0,
+      "feeKsh": 0,
+      "feeLabel": "Per person",
+      "image": "hq-crater-rest",
+      "poster": "poster-banana-hill",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "An early start from the Maasai Mara University main gate for a hike up Banana Hill. Built for every fitness level, with the landscapes of Narok County the whole way up.",
+      "includes": [
+        "Guided hike",
+        "Scenic viewpoints across Narok County"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "hippo-campsite-naivasha",
+      "title": "Hippo Campsite Naivasha",
+      "subtitle": "Two days camping",
+      "startsAt": "2025-02-28T08:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Hippo Campsite, Naivasha",
+      "distanceKm": 0,
+      "feeKsh": 2000,
+      "feeLabel": "Per person",
+      "image": "hq-tents-shelter",
+      "poster": "poster-hippo-naivasha",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "Two days camping at Hippo Campsite on Lake Naivasha, 28 February to 1 March 2025. Bootcamp, face painting and a night bonfire, plus a visit to the BMM riders.",
+      "includes": [
+        "Transport to and from Naivasha",
+        "Camping and entry fee",
+        "Light food and drink",
+        "Bonfire",
+        "Outdoor and gaming activities: bootcamp and face painting",
+        "Visit to the BMM riders"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "mountain-biking-adventure",
+      "title": "Mountain Biking Adventure",
+      "subtitle": "15 km guided ride",
+      "startsAt": "2025-09-26T08:00:00+03:00",
+      "locationFrom": "Maasai Mara University Main Gate",
+      "locationTo": "The Enkare Restaurant",
+      "distanceKm": 15,
+      "feeKsh": 300,
+      "feeLabel": "Bike fee",
+      "image": "hq-cycling-euphorbia",
+      "poster": "poster-mountain-biking",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "A 15 kilometre guided ride from the Maasai Mara University main gate out to the Enkare Restaurant, running 8:00 AM to 6:00 PM. Mixed terrain, high temperatures and a rider safety workshop on the day.",
+      "includes": [
+        "Guided rides",
+        "Rider safety workshop"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "paradise-lost-kiambu",
+      "title": "Paradise Lost Kiambu",
+      "subtitle": "Two days and one night camping",
+      "startsAt": "2025-10-03T08:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Paradise Lost, Kiambu",
+      "distanceKm": 0,
+      "feeKsh": 2999,
+      "feeLabel": "Per person",
+      "image": "hq-camp-pitched",
+      "poster": "poster-paradise-lost",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "Two days and one night camping at Paradise Lost in Kiambu, 3 to 4 October 2025, with a stopover at the Maai Mahiu escarpment viewpoint on the way.",
+      "includes": [
+        "Transportation to and from",
+        "Stopover at the Maai Mahiu escarpment viewpoint",
+        "Camping and entry fee",
+        "Outdoor and gaming activities",
+        "Bonfire and game night",
+        "Hike and trails inside Karura Forest",
+        "Cave man tour: waterfall, stone age cave and nature walk",
+        "Light food and drinks",
+        "Water sport"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "dinner-night-oloirien",
+      "title": "Dinner Night at Oloirien",
+      "subtitle": "Chill and dine · official dress",
+      "startsAt": "2025-12-13T15:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Oloirien Hotel and Resort",
+      "distanceKm": 0,
+      "feeKsh": 0,
+      "feeLabel": "Per person",
+      "image": "hq-dinner-table",
+      "poster": "poster-dinner-oloirien",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "A night of warm conversation at the Oloirien Hotel and Resort, 3:00 PM to 10:00 PM on Saturday 13 December 2025. Theme was a chill and dine experience, dress code official outfit.",
+      "includes": [],
+      "payNote": ""
+    },
+    {
+      "slug": "valentines-dinner-night",
+      "title": "Valentine's Dinner Night",
+      "subtitle": "Celebrating love in all its forms",
+      "startsAt": "2026-02-14T15:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Olari Lounge Bar and Grill",
+      "distanceKm": 0,
+      "feeKsh": 0,
+      "feeLabel": "Per person",
+      "image": "hq-date-night",
+      "poster": "poster-valentines-dinner",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "Valentine's night at the Olari Lounge Bar and Grill, 3:00 PM to 11:00 PM on Saturday 14 February 2026. Dress code was official with a touch of red.",
+      "includes": [],
+      "payNote": ""
+    },
+    {
+      "slug": "nakuru-city-road-trip",
+      "title": "Nakuru City Road Trip",
+      "subtitle": "Fourth edition · 3 days and 2 nights",
+      "startsAt": "2026-02-20T08:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Nakuru City",
+      "distanceKm": 0,
+      "feeKsh": 3000,
+      "feeLabel": "Per person",
+      "image": "hq-group-large",
+      "poster": "poster-nakuru-road-trip",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "The fourth edition of the Nakuru City road trip, 20 to 22 February 2026. Three days and two nights taking in the Menengai Crater, Lord Egerton Castle and the Dondori waterfall.",
+      "includes": [
+        "Return transport from Narok",
+        "Entrance to Menengai Crater, Lord Egerton Castle and Dondori Falls",
+        "Tented camp fee",
+        "Heavy food",
+        "Night bonfire",
+        "Cave man tour",
+        "Gaming and outdoor activities"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "narok-airstrip-hiking-trails",
+      "title": "Narok Airstrip Hiking Trails",
+      "subtitle": "Guided hike and bike riding",
+      "startsAt": "2026-03-21T08:00:00+03:00",
+      "locationFrom": "Narok Airstrip",
+      "locationTo": "Narok Airstrip trails",
+      "distanceKm": 0,
+      "feeKsh": 300,
+      "feeLabel": "Per person",
+      "image": "hq-forest-walk",
+      "poster": "poster-narok-airstrip",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "A morning on the trails at the Narok Airstrip, starting 8:00 AM on 21 March 2026. Bike riding, a guided hike, time for nature photography and a run through trail safety.",
+      "includes": [
+        "Bike riding",
+        "Guided hike",
+        "Nature photography opportunities",
+        "Trail safety tips"
+      ],
+      "payNote": ""
+    },
+    {
+      "slug": "dinner-night-zebu",
+      "title": "Dinner Night at Zebu",
+      "subtitle": "Birthday celebrants and gift exchange",
+      "startsAt": "2026-04-10T15:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Zebu Restaurant and Lodging",
+      "distanceKm": 0,
+      "feeKsh": 400,
+      "feeLabel": "Per person",
+      "image": "hq-dinner-table",
+      "poster": "poster-dinner-zebu",
+      "status": "past",
+      "featured": false,
+      "active": true,
+      "description": "An evening at the Zebu Restaurant and Lodging from 3:00 PM on 10 April 2026, celebrating the January to April birthdays with games and a gift exchange. Dress code was casual with a touch of blue or red.",
+      "includes": [],
+      "payNote": ""
+    },
+    {
+      "slug": "twende-twin-rivers-tigoni",
+      "title": "Twende Twin Rivers Tigoni",
+      "subtitle": "Fifth Edition · 2 days and 1 night camping",
+      "startsAt": "2026-10-16T08:00:00+03:00",
+      "locationFrom": "Narok",
+      "locationTo": "Twin Rivers Resort, Tigoni",
+      "distanceKm": 0,
+      "feeKsh": 3599,
+      "feeLabel": "Per person",
+      "image": "hq-bonfire",
+      "poster": "event-twin-rivers-poster",
+      "status": "upcoming",
+      "featured": true,
+      "active": true,
+      "description": "Two days and one night camping at Twin Rivers Resort in Tigoni, the fifth edition of the trip. Transport runs return from Narok with a stopover at the Great Rift Valley escarpment on the way. Ksh 3,599 covers everything on the list below.\n\nThe date is 16 to 17 October 2026. Places are limited by transport, so confirm early.",
+      "includes": [
+        "Return transport from Narok",
+        "Stopover at the Great Rift Valley escarpment",
+        "Camping, bonfire and entrance fees",
+        "Heavy home-made supper and breakfast",
+        "Outdoor games: ringtoss, cornhole, tic-tac-toe and Connect 4",
+        "Ziplining, giant swing, high ropes and wall climbing",
+        "Archery, giant jenga, darts and badminton",
+        "Serene nature trails",
+        "Pool, foosball and table tennis",
+        "Cake cutting"
+      ],
+      "payNote": "Lipa na M-Pesa · Paybill 522522 · Account 1317899717"
+    },
+    {
+      "slug": "cycling-event-jersey-edition",
+      "title": "Cycling Event · Jersey Edition",
+      "subtitle": "Bike Riding Tour · 32 Km",
+      "startsAt": "2026-03-14T08:00:00+03:00",
+      "locationFrom": "Maasai Mara University Main Gate",
+      "locationTo": "Ewaso Ng'iro, Narok County",
+      "distanceKm": 32,
+      "feeKsh": 300,
+      "feeLabel": "Bike fee",
+      "image": "hq-cycling-signpost",
+      "status": "past",
+      "featured": false,
+      "description": "Our jersey edition ride left the Maasai Mara University main gate at 8:00 AM and ran out to Ewaso Ng'iro in Narok County. Bike fee was Ksh 300. Riders came from the university and from the Narok cycling community.",
+      "active": true,
+      "poster": "poster-cycling-jersey",
+      "includes": [],
+      "payNote": ""
+    },
+    {
+      "slug": "ngong-hills-sunrise-hike",
+      "title": "Ngong Hills Sunrise Hike",
+      "subtitle": "Seven peaks · Beginner friendly",
+      "startsAt": "2026-09-12T05:30:00+03:00",
+      "locationFrom": "Narok pickup",
+      "locationTo": "Ngong Hills Forest Reserve",
+      "distanceKm": 14,
+      "feeKsh": 1500,
+      "feeLabel": "Per person",
+      "image": "gallery-ngong-hills",
+      "status": "upcoming",
+      "featured": false,
+      "description": "We leave at 5:30 AM to be on the ridge as the sun comes up over the city. Fourteen kilometres across all seven peaks with the Rift Valley falling away on your right the whole way. Fee covers transport, the forest reserve entry fee and a guide.",
+      "active": false,
+      "poster": "",
+      "includes": [],
+      "payNote": ""
+    },
+    {
+      "slug": "mount-longonot-crater-challenge",
+      "title": "Mount Longonot Crater Challenge",
+      "subtitle": "Summit and full crater loop",
+      "startsAt": "2026-10-10T06:00:00+03:00",
+      "locationFrom": "Narok pickup",
+      "locationTo": "Mount Longonot National Park",
+      "distanceKm": 13,
+      "feeKsh": 2500,
+      "feeLabel": "Per person",
+      "image": "gallery-longonot-crater",
+      "status": "upcoming",
+      "featured": false,
+      "description": "The steep climb to the crater rim at 2,776 metres then the full loop around the crater rather than the usual turn back at the top. Roughly six hours of walking. Fee covers transport, KWS park entry and a guide.",
+      "active": false,
+      "poster": "",
+      "includes": [],
+      "payNote": ""
+    }
+  ],
+  "gallery": [
+    {
+      "slug": "hq-forest-walk",
+      "title": "On the forest trail",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-longonot-summit",
+      "title": "At the Mount Longonot summit",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-crater-rest",
+      "title": "A rest on the crater slope",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-group-large",
+      "title": "The whole group out together",
+      "category": "Team Building"
+    },
+    {
+      "slug": "hq-camp-pitched",
+      "title": "Camp pitched for the night",
+      "category": "Camping"
+    },
+    {
+      "slug": "hq-tents-shelter",
+      "title": "Tents under the shelter",
+      "category": "Camping"
+    },
+    {
+      "slug": "hq-tents-dome",
+      "title": "Set up and ready",
+      "category": "Camping"
+    },
+    {
+      "slug": "hq-dinner-table",
+      "title": "An evening out",
+      "category": "Dinner Nights"
+    },
+    {
+      "slug": "hq-shirt-worn",
+      "title": "HikeQuest kit on the trail",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-waterfall-group",
+      "title": "Under the falls",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-waterfall-rocks",
+      "title": "On the rocks at the waterfall",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-waterfall-solo",
+      "title": "Standing in the spray",
+      "category": "Hiking"
+    },
+    {
+      "slug": "hq-cycling-euphorbia",
+      "title": "Setting off under the euphorbia trees",
+      "category": "Cycling"
+    },
+    {
+      "slug": "hq-cycling-group",
+      "title": "Lined up before the ride",
+      "category": "Cycling"
+    },
+    {
+      "slug": "hq-cycling-signpost",
+      "title": "A stop on the road",
+      "category": "Cycling"
+    },
+    {
+      "slug": "hq-cycling-verge",
+      "title": "Resting on the verge",
+      "category": "Cycling"
+    },
+    {
+      "slug": "hq-bonfire",
+      "title": "Bonfire at camp",
+      "category": "Camping"
+    },
+    {
+      "slug": "hq-boat-naivasha",
+      "title": "On the water",
+      "category": "Camping"
+    },
+    {
+      "slug": "hq-group-plains",
+      "title": "The crew out on the plains",
+      "category": "Team Building"
+    },
+    {
+      "slug": "hq-fist-bump",
+      "title": "Before we set off",
+      "category": "Team Building"
+    },
+    {
+      "slug": "gallery-batian-peak",
+      "title": "Batian Peak, Mount Kenya",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-longonot-crater",
+      "title": "Mount Longonot crater",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-longonot-ridge",
+      "title": "The Longonot crater rim",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-ngong-hills",
+      "title": "Ngong Hills ridge",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-aberdare-falls",
+      "title": "Gura Falls, Aberdares",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-karura-waterfall",
+      "title": "Karura Forest waterfall",
+      "category": "Hiking"
+    },
+    {
+      "slug": "gallery-hells-gate",
+      "title": "Hell's Gate cliffs",
+      "category": "Cycling"
+    },
+    {
+      "slug": "gallery-mara-lion",
+      "title": "Lioness in the Maasai Mara",
+      "category": "Safari"
+    },
+    {
+      "slug": "gallery-mara-zebra",
+      "title": "Zebra and wildebeest, Maasai Mara",
+      "category": "Safari"
+    },
+    {
+      "slug": "gallery-amboseli",
+      "title": "Amboseli under Kilimanjaro",
+      "category": "Safari"
+    },
+    {
+      "slug": "gallery-lake-nakuru",
+      "title": "Flamingos at Lake Nakuru",
+      "category": "Safari"
+    },
+    {
+      "slug": "gallery-chyulu-sunset",
+      "title": "Sunset over the Chyulu Hills",
+      "category": "Road Trips"
+    }
+  ],
+  "merchandise": [
+    {
+      "slug": "hikequest-polo",
+      "name": "Polo T-Shirt",
+      "priceKsh": 800,
+      "image": "merch-polo-front",
+      "imageBack": "merch-polo-back",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "inStock": true,
+      "description": "Khaki polo with the HikeQuest badge on the left chest and the claw mark on the hem. The name runs across the shoulders on the back."
+    },
+    {
+      "slug": "hikequest-tee",
+      "name": "Round Neck T-Shirt",
+      "priceKsh": 600,
+      "image": "merch-tee-front",
+      "imageBack": "merch-tee-back",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "inStock": true,
+      "description": "Black round neck tee carrying the same artwork as the polo: badge on the chest, claw mark on the hem and the name across the back."
+    }
+  ],
+  "posts": [
+    {
+      "slug": "first-hike-in-kenya-what-to-carry",
+      "title": "Your first hike in Kenya: what to actually carry",
+      "excerpt": "Most first-timers pack too much of the wrong thing then borrow the right thing on the trail. Here is the honest list.",
+      "image": "blog-hells-gate",
+      "author": "HikeQuest Team",
+      "publishedAt": "2026-07-18",
+      "category": "Guides",
+      "body": "Every hike we run has at least one person carrying a full suitcase and one person carrying nothing at all. Both of them suffer. Here is what two years of Saturday mornings has taught us about the middle ground.\n\n## Footwear decides your day\n\nMore than anything else on this list. Trail shoes with real grip beat expensive boots you have never worn before. Volleys and fashion sneakers are how people slide down the Longonot ash on the way back. Break new shoes in on a short walk first.\n\n## Two litres of water, minimum\n\nKenyan altitude dehydrates you quietly. On Ngong Hills there is nowhere to refill along the ridge. On Longonot there is nothing on the crater loop at all. Carry it up or go without it.\n\n## Layers, not one warm thing\n\nMorning at the Elephant Hill trailhead is genuinely cold, midday is hot then the summit is cold again. A t-shirt, a fleece and a light waterproof handles all three. One heavy jacket handles none of them.\n\n## The things people forget\n\nSunscreen at altitude, a hat, a torch for early starts, cash for the gate where the card machine is down, a plastic bag for your own rubbish. Snacks that survive being sat on.\n\n## What you can leave behind\n\nJeans, a laptop bag, three changes of clothes for a day hike, glass bottles, speakers. Somebody always brings a speaker."
+    },
+    {
+      "slug": "hells-gate-cycling-guide",
+      "title": "Cycling Hell's Gate: the only park in Kenya where you can",
+      "excerpt": "Zebra on one side, cliffs on the other and no engine noise. A practical guide to riding the valley floor.",
+      "image": "adventure-cycling",
+      "author": "HikeQuest Team",
+      "publishedAt": "2026-06-05",
+      "category": "Destinations",
+      "body": "Hell's Gate National Park sits above Naivasha, roughly two hours up the Rift Valley from Narok. It is the one national park in the country where you are allowed to cycle among the game, which makes it unlike anywhere else you can ride.\n\n## The ride itself\n\nFrom Elsa Gate the track runs roughly 22km along the valley floor to the Ol Njorowa gorge. It is flat, it is dusty and it is genuinely easy riding. Zebra, warthog, buffalo and giraffe graze a short distance off the track and mostly ignore you.\n\n## Bikes\n\nYou can hire at the gate. The hire bikes are basic single-speeds that have done a lot of kilometres, so check the brakes before you pay. If you own a bike, bring it. We carry them on a rack.\n\n## The gorge\n\nLeave the bikes at Central Tower and walk down. The gorge is narrow, hot and fed by springs. Take a guide from the gate for this section rather than wandering in alone. Flash flooding is a real risk in the rains.\n\n## Practical notes\n\nGo early, the valley bakes by midday. Carry more water than you think. There is nothing to buy inside the park. Helmets are compulsory on our rides and should be compulsory on yours."
+    },
+    {
+      "slug": "point-lenana-three-day-trek",
+      "title": "Point Lenana in three days: what the climb is really like",
+      "excerpt": "Kenya's trekking summit at 4,985 metres does not need ropes. It does need altitude sense and a head torch.",
+      "image": "blog-aberdares",
+      "author": "HikeQuest Team",
+      "publishedAt": "2026-05-22",
+      "category": "Guides",
+      "body": "Mount Kenya has three summits worth naming. Batian and Nelion are technical climbs. Point Lenana at 4,985 metres is the one you can walk to, which is why it is on so many Kenyan bucket lists.\n\n## Day one\n\nDrive to the Naro Moru or Sirimon gate then walk in through farmland and forest to the first camp. It is a long day of steady walking rather than a hard one. Drink constantly from the start.\n\n## Day two\n\nThe famous vertical bog on the Naro Moru route then out onto open moorland with giant groundsel standing around you like something prehistoric. You reach Mackinder's Camp in the afternoon. Most people get their first headache here. That is altitude and it is normal.\n\n## Day three\n\nUp between two and three in the morning by head torch, on scree, in the cold. This is the hard part and nobody enjoys it while it is happening. You reach Lenana for sunrise over the glaciers then descend all the way out the same day.\n\n## Being honest about altitude\n\nFitness does not protect you from altitude sickness. Going slowly does. If someone in the group has to turn back, a guide goes down with them. That is not a failure and it is the reason we run two guides on every mountain trip."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Wanjiru",
+      "location": "Nairobi",
+      "quote": "First hike I had ever done was Ngong Hills with these guys. The sweeper guide stayed with me the whole way and I never once felt like the slow one holding everybody up.",
+      "rating": 5,
+      "isSample": true
+    },
+    {
+      "name": "Brian",
+      "location": "Nakuru",
+      "quote": "Booked the Longonot crater loop for a group of twelve. Transport was on time, the fee covered exactly what they said it would and nobody had to chase anyone for change.",
+      "rating": 5,
+      "isSample": true
+    },
+    {
+      "name": "Achieng",
+      "location": "Kisumu",
+      "quote": "We used them for a company team-building day at Naivasha. They planned it around what we asked for instead of running a stock programme. Our own team leads got to take part for once.",
+      "rating": 5,
+      "isSample": true
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I book a place on a hike?",
+      "a": "Fill in the booking form on the adventure page or send us a WhatsApp message. We confirm your place once payment is received. Places on popular dates go quickly, so book early."
+    },
+    {
+      "q": "What does the price include?",
+      "a": "Every listing has an includes section. As a rule it covers return transport from Narok, park or reserve entry fees and a guide. Meals are included on camping and overnight trips only."
+    },
+    {
+      "q": "Do I need to be fit?",
+      "a": "For Ngong Hills or a game drive, no. For Elephant Hill or Point Lenana, yes, and we will tell you honestly before you pay. Every listing carries a difficulty rating."
+    },
+    {
+      "q": "What happens if it rains?",
+      "a": "Hikes run in the rain. We only cancel for conditions that make a route genuinely unsafe, such as flooding in the Hell's Gate gorge. If we cancel, you can move to another date or take a refund."
+    },
+    {
+      "q": "Can you organise a private trip for my group?",
+      "a": "Yes. Most of our team-building and road-trip work is private groups. Tell us the group size, the date and the budget and we will come back with a plan and a cost per head."
+    },
+    {
+      "q": "How do I pay?",
+      "a": "M-Pesa to the number on our contact page. Send us the confirmation message and we will mark your place as confirmed."
+    }
+  ]
+}
